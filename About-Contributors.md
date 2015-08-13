@@ -1,0 +1,1 @@
+This page is some information about the contributors.
